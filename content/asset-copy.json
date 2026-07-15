@@ -1,0 +1,116 @@
+[
+  {
+    "file": "product-cover.png",
+    "kicker": "28题工作环境适配测试",
+    "title": "你到底适合什么工作环境？",
+    "footer": "大厂/小团队 · 稳定/成长 · 30天验证路线"
+  },
+  {
+    "file": "note-01-cover.png",
+    "kicker": "先别急着交申请",
+    "title": "每天都想辞职的人",
+    "footer": "先分清：该走，还是只是太累"
+  },
+  {
+    "file": "note-01-q1-q2.png",
+    "kicker": "凭第一感觉去选，不要犹豫",
+    "title": "Q1-Q2",
+    "footer": "按顺序记下字母"
+  },
+  {
+    "file": "note-01-q3-q4.png",
+    "kicker": "凭第一感觉去选，不要犹豫",
+    "title": "Q3-Q4",
+    "footer": "按顺序记下字母"
+  },
+  {
+    "file": "note-01-q5.png",
+    "kicker": "凭第一感觉去选，不要犹豫",
+    "title": "Q5",
+    "footer": "按顺序记下字母"
+  },
+  {
+    "file": "note-02-cover.png",
+    "kicker": "不是只有走或留",
+    "title": "想辞职，可能是4种状态",
+    "footer": "先看清问题，再考虑下一步"
+  },
+  {
+    "file": "note-02-battery-q1.png",
+    "kicker": "凭第一感觉选，记下字母",
+    "title": "工作在耗你什么 Q1",
+    "footer": "5道题，找出主要消耗来源"
+  },
+  {
+    "file": "note-02-battery-q2-q3.png",
+    "kicker": "继续检测",
+    "title": "工作在耗你什么 Q2-Q3",
+    "footer": "按顺序记下字母"
+  },
+  {
+    "file": "note-02-battery-q4-q5.png",
+    "kicker": "快完成了",
+    "title": "工作在耗你什么 Q4-Q5",
+    "footer": "按顺序记下字母"
+  },
+  {
+    "file": "note-02-battery-submit.png",
+    "kicker": "检测完成",
+    "title": "把5位答案连起来",
+    "footer": "评论答案串并@问一问"
+  },
+  {
+    "file": "note-03-cover.png",
+    "kicker": "给纠结中的你",
+    "title": "别在最累的时候决定辞职",
+    "footer": "先恢复判断力，再决定去留"
+  },
+  {
+    "file": "note-03-readiness-q1.png",
+    "kicker": "凭第一感觉选，记下字母",
+    "title": "适不适合现在辞职 Q1",
+    "footer": "先看清状态，再决定下一步"
+  },
+  {
+    "file": "note-03-readiness-q2-q3.png",
+    "kicker": "继续作答",
+    "title": "适不适合现在辞职 Q2-Q3",
+    "footer": "按顺序记下字母"
+  },
+  {
+    "file": "note-03-readiness-q4-q5.png",
+    "kicker": "快完成了",
+    "title": "适不适合现在辞职 Q4-Q5",
+    "footer": "按顺序记下字母"
+  },
+  {
+    "file": "note-03-readiness-submit.png",
+    "kicker": "完成作答",
+    "title": "评论5位答案串",
+    "footer": "下方可做12题完整版"
+  },
+  {
+    "file": "note-04-change-q1.png",
+    "kicker": "凭第一感觉选，记下字母",
+    "title": "换工作还是换活法 Q1",
+    "footer": "看看问题到底来自哪里"
+  },
+  {
+    "file": "note-04-change-q2-q3.png",
+    "kicker": "继续作答",
+    "title": "换工作还是换活法 Q2-Q3",
+    "footer": "按顺序记下字母"
+  },
+  {
+    "file": "note-04-change-q4-q5.png",
+    "kicker": "快完成了",
+    "title": "换工作还是换活法 Q4-Q5",
+    "footer": "按顺序记下字母"
+  },
+  {
+    "file": "note-04-change-submit.png",
+    "kicker": "完成作答",
+    "title": "评论5位答案串",
+    "footer": "下方可做12题完整版"
+  }
+]

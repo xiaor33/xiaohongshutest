@@ -1,0 +1,25 @@
+{
+  "name": "work-diagnostic-test",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:e2e": "playwright test",
+    "preview-asset": "npm run build && node scripts/generate-report-preview.mjs",
+    "assets": "node scripts/verify-marketing-assets.mjs",
+    "relationship-assets": "node scripts/generate-relationship-validation-notes.mjs",
+    "relationship-preview": "npm run build && node scripts/generate-relationship-report-preview.mjs"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.53.1",
+    "jsdom": "^26.1.0",
+    "sharp": "^0.34.2",
+    "vite": "^7.0.0",
+    "vitest": "^3.2.4"
+  }
+}

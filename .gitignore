@@ -1,0 +1,15 @@
+.worktrees/
+.tmp/
+node_modules/
+dist/
+playwright-report/
+test-results/
+.vercel/
+.vercel
+.emergency-publish/
+data/*auth*.png
+output-screen*.png
+output-note*.png
+.env
+.env.*
+!.env.example
